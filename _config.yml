@@ -19,3 +19,16 @@ defaults:
     values:
       layout: page
       image: "/assets/images/Multimodal_pathway_conceptual_image.png"
+
+# Development-only tooling is not part of the published website.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle
+  - vendor/cache
+  - vendor/gems
+  - vendor/ruby
+  - scripts
+  - ChangeLog.md
+  - .exchange

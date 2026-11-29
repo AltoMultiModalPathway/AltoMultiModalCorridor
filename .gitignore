@@ -6,3 +6,6 @@ _site/
 vendor/bundle/
 .DS_Store
 Thumbs.db
+
+# Local collaboration exchange archives
+.exchange/

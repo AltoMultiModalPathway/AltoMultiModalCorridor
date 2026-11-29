@@ -1,8 +1,10 @@
 # How to set up the environment
 
-1. Clone the repo or unzip the directory, say to D:\My Documents\AltoMultiModalCorridor\AltoMultiModalCorridor
+For ongoing Git/ChatGPT collaboration, use a Git clone rather than an unzipped source snapshot. See [Workflow.md](Workflow.md) for the current exchange and review procedure. The instructions below describe the original environment; check existing tools before reinstalling.
 
-2. Cd to the top level: cd D:\My Documents\AltoMultiModalCorridor\AltoMultiModalCorridor
+1. Open the existing clone or clone the repo, for example to D:\My Documents\AltoMultiModalCorridor\AltoMultiModalCorridor
+
+2. Cd to the top level: `cd "D:\My Documents\AltoMultiModalCorridor\AltoMultiModalCorridor"`
 
 3. Install Ruby from https://rubyinstaller.org/downloads/. Choose the 3.1.7 version of the Ruby+Devkit install (you may need to look in the archives for this)
 

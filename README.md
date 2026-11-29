@@ -17,6 +17,14 @@ Static advocacy website for the Alto Multimodal Trail concept.
 3. Run `bundle exec jekyll serve`.
 4. Open the local server URL shown in the terminal.
 
+## Collaboration workflow
+
+See [docs/Workflow.md](docs/Workflow.md) for the current Git/ChatGPT export, import, review and publishing process. Use a clean Git clone, not an extracted GitHub ZIP, for local development.
+
+- `scripts/Export-Repository.ps1`: export a committed source snapshot.
+- `scripts/Import-Repository.ps1`: check and apply a returned change package on a review branch.
+- [ChangeLog.md](ChangeLog.md): append-only collaboration change history.
+
 ## Key documentation
 
 - `docs/SiteDesign.md`
