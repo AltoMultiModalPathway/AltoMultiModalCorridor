@@ -2,9 +2,27 @@
 
 ## Purpose
 
-This document captures the agreed design direction for the Alto Multimodal Trail advocacy website so that the site can be developed consistently over time and the key decisions from early planning are not lost.
+This document captures the agreed design direction for the Corridor for All / Un corridor pour tous advocacy website so that the site can be developed consistently over time and the key decisions from early planning are not lost.
 
 This document is intended to be stored in source control and updated deliberately as the design evolves.
+
+---
+
+## Approved public branding (2026-11-29)
+
+The initiative uses these exact names and taglines:
+
+| Language | Name | Tagline |
+| --- | --- | --- |
+| English | Corridor for All | High-Speed Rail. Human-Speed Trail. |
+| French | Un corridor pour tous | Train à grande vitesse. Sentier à échelle humaine |
+
+- Both names have equal visual weight in the site-wide header, homepage hero and footer. Both taglines have equal visual weight in the hero. Use actual text, with language attributes on the English and French lines, rather than baking the words into images.
+- `_config.yml` holds the authoritative `brand` fields for visible names and taglines, plus the combined `title` and description used by Jekyll SEO. Keep metadata and documentation consistent if the branding changes.
+- The homepage retains its descriptive proposal heading, conceptual illustration, existing copy and calls to action. Use the existing colour palette and typography; no new logo is required for this phase.
+- The header retains its navigation and utility links; on wider screens the bilingual name occupies its own row above the navigation. At smaller widths the layout stacks and wraps naturally.
+- Update campaign-name references in metadata and project documentation. Preserve references to Alto as the rail project and to the physical multimodal trail. Existing downloadable documents, illustrations, email address, GitHub identity and all published URLs remain unchanged.
+- This is a bilingual brand identity, not a full French-language translation. The existing site content and navigation remain in English.
 
 ---
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This document defines the content plan for the Alto Multimodal Trail website. It complements:
+This document defines the content plan for the Corridor for All / Un corridor pour tous website. It complements:
 
 - `SiteDesign.md` — design intent, personas, IA, UX guidance
 - `ImplementationPlan.md` — phased implementation and delivery plan

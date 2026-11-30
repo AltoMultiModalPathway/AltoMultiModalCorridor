@@ -2,13 +2,23 @@
 layout: page
 hide_title: true
 title: Home
-description: Home page for the Alto Multimodal Trail campaign, introducing the proposal to add a year-round pathway alongside the Alto corridor.
+description: "Corridor for All / Un corridor pour tous — High-Speed Rail. Human-Speed Trail. A year-round multimodal pathway alongside the proposed Alto high-speed rail corridor."
 summary: A public-benefit vision for considering a multimodal pathway alongside the proposed Alto high-speed rail project.
 permalink: /
 ---
 
 <section class="hero">
-  <h1>A Multimodal Pathway Along the Alto Corridor</h1>
+  <div class="hero-brand">
+    <h1 class="brand-name">
+      <span lang="en">{{ site.brand.name_en | escape }}</span>
+      <span lang="fr">{{ site.brand.name_fr | escape }}</span>
+    </h1>
+    <div class="brand-taglines">
+      <p lang="en">{{ site.brand.tagline_en | escape }}</p>
+      <p lang="fr">{{ site.brand.tagline_fr | escape }}</p>
+    </div>
+  </div>
+  <h2 class="hero-proposal">A Multimodal Pathway Along the Alto Corridor</h2>
   <figure>
     <img src="{{ '/assets/images/Multimodal_Pathway_wide_aspect.png' | relative_url }}" alt="A conceptual view of the multimodal corridor">
   </figure>

@@ -20,7 +20,8 @@ img { max-width: 100%; height: auto; }
 .site-main { padding: 2rem 0 4rem; }
 .site-header { background: var(--surface); border-bottom: 1px solid var(--border); }
 .header-inner { display: grid; gap: 1rem; padding: 1rem 0; }
-.site-title { font-weight: 800; font-size: 1.2rem; color: var(--text); text-decoration: none; }
+.brand-name { display: grid; gap: 0.16em; line-height: 1.18; overflow-wrap: anywhere; }
+.site-title { font-weight: 800; font-size: 1.2rem; color: var(--text); text-decoration: none; justify-self: start; }
 .main-nav, .utility-nav { display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem; }
 .main-nav a, .utility-nav a { text-decoration: none; color: var(--text); }
 .main-nav a[aria-current="page"], .utility-nav a[aria-current="page"] { font-weight: 700; }
@@ -39,6 +40,12 @@ img { max-width: 100%; height: auto; }
 .hero { padding: 2rem; margin-bottom: 1.5rem; }
 .hero h1 { font-size: clamp(2rem, 5vw, 3.3rem); line-height: 1.08; margin: 0 0 1rem; }
 .hero p { max-width: 60ch; color: var(--muted); font-size: 1.1rem; }
+.hero-brand { text-align: center; padding: 0.5rem 0 1.5rem; }
+.hero-brand h1 { color: var(--accent-strong); font-size: clamp(1.85rem, 5vw, 3.3rem); }
+.hero-brand h1::after { content: ""; display: block; width: 4rem; height: 3px; background: var(--accent); margin: 0.5rem auto 0; }
+.brand-taglines { display: grid; gap: 0.35rem; }
+.hero .brand-taglines p { margin: 0 auto; max-width: none; font-weight: 600; font-size: clamp(1rem, 2.5vw, 1.35rem); color: var(--text); }
+.hero-proposal { font-size: clamp(1.2rem, 3vw, 1.6rem); line-height: 1.3; margin: 0 0 1rem; text-align: center; }
 .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.2rem; }
 
 .grid { display: grid; gap: 1rem; }
@@ -73,6 +80,8 @@ img { max-width: 100%; height: auto; }
 .card-link h3 { color: var(--accent); }
 
 .site-footer { margin-top: 4rem; background: #111827; color: #e5e7eb; }
+.footer-brand { padding-top: 2rem; }
+.footer-brand .brand-name { display: inline-grid; font-size: 1.2rem; font-weight: 800; }
 .footer-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -104,7 +113,8 @@ figure img {
 }
 
 @media (min-width: 880px) {
-  .header-inner { grid-template-columns: auto 1fr auto; align-items: center; }
+  .header-inner { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+  .header-inner .site-title { grid-column: 1 / -1; }
   .header-actions { justify-content: flex-end; }
 }
 

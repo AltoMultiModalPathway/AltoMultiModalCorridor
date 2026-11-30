@@ -1,4 +1,10 @@
 <footer class="site-footer">
+  <div class="container footer-brand">
+    <a class="brand-name" href="{{ '/' | relative_url }}">
+      <span lang="en">{{ site.brand.name_en | escape }}</span>
+      <span lang="fr">{{ site.brand.name_fr | escape }}</span>
+    </a>
+  </div>
   <div class="container footer-grid">
     <div>
       <h2>About</h2>

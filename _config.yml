@@ -1,5 +1,10 @@
-title: Alto Multimodal Trail
-description: Advocacy website for a multimodal pathway alongside the proposed Alto high-speed rail corridor.
+title: "Corridor for All / Un corridor pour tous"
+description: "High-Speed Rail. Human-Speed Trail. Train à grande vitesse. Sentier à échelle humaine — advocating for a multimodal pathway alongside the proposed Alto high-speed rail corridor."
+brand:
+  name_en: "Corridor for All"
+  name_fr: "Un corridor pour tous"
+  tagline_en: "High-Speed Rail. Human-Speed Trail."
+  tagline_fr: "Train à grande vitesse. Sentier à échelle humaine"
 url: "https://altomultimodalpathway.github.io"
 baseurl: "/AltoMultiModalCorridor"
 markdown: kramdown

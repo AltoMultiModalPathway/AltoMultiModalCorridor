@@ -1,6 +1,10 @@
-# Alto Multimodal Trail
+# Corridor for All / Un corridor pour tous
 
-Static advocacy website for the Alto Multimodal Trail concept.
+High-Speed Rail. Human-Speed Trail.
+
+Train à grande vitesse. Sentier à échelle humaine
+
+Static advocacy website for a multimodal pathway alongside the proposed Alto high-speed rail corridor. The public branding requirements are recorded in [docs/SiteDesign.md](docs/SiteDesign.md).
 
 ## Stack
 

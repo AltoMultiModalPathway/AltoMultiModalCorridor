@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This document defines the phased implementation of the Alto Multimodal Trail advocacy website so that the work can be managed in source control and executed incrementally.
+This document defines the phased implementation of the Corridor for All / Un corridor pour tous advocacy website so that the work can be managed in source control and executed incrementally.
 
 This plan is based on the agreed design direction captured in `SiteDesign.md`.
 
