@@ -75,7 +75,7 @@ Sources: [La Voie Bleue — Metz to Pont-à-Mousson](https://en.lavoiebleue.com/
 
 The extension of the road tunnel under the Schiphol airport carried out between 1993 and 2000 included also adding a separate bicycle tunnel. The tunnel is 650 m long and connects the airport terminal with the town of Badhoevedorp, passing under one of the runways. It is also a part of the recreational cycle node network. 
 
-Alto could assess opportunities to integrate a separate public path with tunnel works, including emergency-access infrastructure being repurposed as a MUP.
+Alto could assess opportunities to integrate a separate public path with tunnel works, including emergency-access tunnels being repurposed as a MUP.
 
 Sources: [ECF](https://www.ecf.com/en/news/ten-t-and-cycling-mapping-good-and-bad-practices-across-europe/)
 
