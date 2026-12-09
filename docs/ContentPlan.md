@@ -470,21 +470,22 @@ Show what still requires study or further work.
 **Primary Persona:** Media / Research Intermediary  
 **Secondary Personas:** Public Decision-Maker, Technical Implementer, Supportive Advocate, Skeptical Stakeholder  
 **Owner:** TBD  
-**Status:** Not Started  
-**Last Updated:** TBD
+**Status:** Implemented as a single evidence page; expansion ongoing
+
+**Last Updated:** 2026-12-09
 
 ### Purpose
-Provide the site’s proof layer and route users to source-backed materials.
+Provide the site’s proof layer and source-backed materials. Research and case studies currently live on `/evidence/`; the subpage routes below are future plans, not active link targets.
 
 ### Required Content Blocks
 - short intro
-- cards linking to:
-  - Research
-  - Case Studies
-  - Downloads
+- source-backed research and case studies, including the six service-road, tunnel and bridge examples added from slides 13–14 of the Alto meeting presentation
+- descriptive image alt text, photo credits and linked sources
+- distinct explanations of relevance to Alto and any verification limits
+- links to separate Research, Case Studies and Downloads pages only when implemented
 
 ### Primary CTA
-- Research
+- Review the evidence and original sources
 
 ### Dependencies
 - evidence inventory started

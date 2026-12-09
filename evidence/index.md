@@ -1,6 +1,6 @@
 ---
 title: Evidence & Research
-description: Evidence section with source-backed material, examples, and research supporting multi-use pathways, bicycle-friendly trains, and bicycle-friendly stations.
+description: Real-world railway, bridge and tunnel examples and research supporting multi-use pathways, bicycle-friendly stations and trains.
 permalink: /evidence/
 section_title: Evidence
 section_url: /evidence/
@@ -28,6 +28,103 @@ section_url: /evidence/
 The [F3 Bicycle Highway](https://www.werkenaandering.be/en/working-on/cycling-infrastructure/f3-bicycle-highway)
  ([see also](https://ney.partners/project/infrastructure-cycle-highway-f3/))
 - Belgium's F3 Cycling Highway follows an existing high-speed rail line, sharing many bridges and crossings to improve the directness and efficiency of the route.
+
+## Ottawa O-Train
+<figure>
+  <img src="{{ 'assets/images/batch_Ottawa_O_Train_Bridge_Over_Hunt_Club.jpg' | relative_url }}" alt="Image showing the O-Train bridge over Hunt Club Road with integrated multi-use pathway">
+  <figcaption>The O-Train has included a parallel multi-use pathway in its bridge design to allow for trail continuity - such as here over Hunt Club Road</figcaption>
+</figure>
+<figure>
+  <img src="{{ 'assets/images/batch_Ottawa_O_Train_Maintenance_Road_2.jpg' | relative_url }}" alt="Image showing the maintenance road doubling as a multi-use path beside the O-Train">
+  <figcaption>The O-Train's construction/maintenance road has been turned into a multi-use path used by hundreds of local residents and long-distance cyclists</figcaption>
+</figure>
+[Ottawa's O-Train](https://www.octranspo.com/en/our-services/o-train-network) shows how maintenance roads can be successfully re-used as a multi-use path. The maintenance road between South Keys and Leitrim stations has been turned into a beautiful pathway that is used by hundreds of local residents and long-distance cyclists each day. After the initial construction of the O-Train the gravel maintenance/construction road was re-surfaced with stone dust to provide a pedestrian and cycling friendly corridor.
+
+The new O-Train bridges have included a parallel multi-use pathway in their design (such as over Hunt Club Road), which allows for a continuous connection from the Osgoode Recreational Trail directly into the City Of Ottawa and National Capital Commission's multi-use trail systems. Planning and building bridges with integrated pathways is crucial to maintaining trail connectivity over large obstacles such as busy roads/highways, ravines, and rivers. The O-Train shows how it can be done.
+
+## RS1 Cycle Highway — Ruhr Valley, Germany
+<figure>
+  <img src="{{ '/assets/images/evidence/rs1-ruhr.png' | relative_url }}" alt="Paved cycling route beside active railway tracks and under a road bridge" width="1024" height="709" loading="lazy" decoding="async">
+  <figcaption>RS1 beside the railway. Credit: Peter Obenhaus</figcaption>
+</figure>
+
+A section of the RS1 cycle highway in the densely populated Ruhr area, doubles as a service road for the railway between Mülheim and Essen (part of the TEN-T core network). In the centre of Mülheim the cycle highways utilises a disused railroad bridge to cross the Ruhr TEN-T inland waterway
+
+Sources: [ECF — TEN-T and cycling: mapping good and bad practices across Europe (2023)](https://www.ecf.com/en/news/ten-t-and-cycling-mapping-good-and-bad-practices-across-europe/); [City of Mülheim — Radschnellweg](https://cms.muelheim-ruhr.de/stadtraum/mobilitaet/mit-dem-fahrrad/radschnellweg).
+
+## LGV Est / Moselle — France
+<figure>
+  <img src="{{ '/assets/images/evidence/lgv-est-moselle.jpg' | relative_url }}" alt="Cyclist on a paved route between railway infrastructure and the canal" width="1000" height="666" loading="lazy" decoding="async">
+  <figcaption>La Voie Bleue near the LGV Est crossing. Credit: ECF</figcaption>
+</figure>
+
+The LGV Est high speed railway crosses a TEN-T conventional line (North Sea - Mediterrean core corridor) and a TEN-T inland waterway (Moselle canal) half-way between Metz and Nancy. 
+
+The service road between the canal and the railway serves as a part of a long distance cycle route, La Voie Bleue.
+
+Sources: [La Voie Bleue — Metz to Pont-à-Mousson](https://en.lavoiebleue.com/cycle-route/metz-pont-a-mousson); [ConstruirAcier / OTUA — engineering structures of the LGV Est](https://www.otua.org/v3/pont-ouvrage-art/realisations/ouvrages-lgv-est.html).
+
+## Buitenvelderttunnel — Schiphol, Netherlands
+<figure>
+  <img src="{{ '/assets/images/evidence/buitenveldertunnel.jpg' | relative_url }}" alt="Interior of a lit cycling tunnel beneath Schiphol Airport" width="1000" height="663" loading="lazy" decoding="async">
+  <figcaption>Buitenvelderttunnel. Credit: ECF.</figcaption>
+</figure>
+
+The extension of the road tunnel under the Schiphol airport carried out between 1993 and 2000 included also adding a separate bicycle tunnel. The tunnel is 650 m long and connects the airport terminal with the town of Badhoevedorp, passing under one of the runways. It is also a part of the recreational cycle node network. 
+
+Alto could assess opportunities to integrate a separate public path with tunnel works, including emergency-access infrastructure being repurposed as a MUP.
+
+Sources: [Schiphol — Cycle around Schiphol](https://www.schiphol.nl/en/schiphol-as-a-neighbour/blog/cycle-around-schiphol/); [Dutch official traffic decision (2017)](https://zoek.officielebekendmakingen.nl/stcrt-2017-26362.html).
+
+## Jauntal Bridge (Jauntalbrücke) — Austria
+<div class="grid grid-2">
+<figure>
+  <img src="{{ '/assets/images/evidence/jauntal-bridge.png' | relative_url }}" alt="Railway bridge on tall piers crossing the Drau River" width="1213" height="908" loading="lazy" decoding="async">
+  <figcaption>Jauntal Bridge, Koralmbahn. Credit: ÖBB/emedia.</figcaption>
+</figure>
+<figure>
+  <img src="{{ '/assets/images/evidence/jauntal-path.png' | relative_url }}" alt="People with bicycles on the deck beneath the railway bridge" width="1200" height="800" loading="lazy" decoding="async">
+  <figcaption>Pedestrian and cycling deck below the tracks. Credit: ÖBB/emedia.</figcaption>
+</figure>
+</div>
+
+The Jauntal Bridge crosses the Drau River in Carinthia as part of the Koralmbahn railway. The 428 metres bridge, 96 metres above the water, is designed for train speeds up to 250 km/h includes a dedicated walking and cycling deck beneath the rail structure.
+
+Source: [ÖBB — Jauntal Bridge walking and cycling deck reopening, June 20, 2024 (German)](https://presse-oebb.at/news-oebb-jauntalbruecke-freigabe-von-fuss-und-radweg-oebb?id=201433&imageid=787234&l=deutsch&menueid=0).
+
+## Monoštor Bridge — Hungary / Slovakia
+<div class="grid grid-2">
+<figure>
+  <img src="{{ '/assets/images/evidence/monostor-bridge.png' | relative_url }}" alt="Cable-stayed road bridge over the Danube beside an older railway bridge" width="1920" height="640" loading="lazy" decoding="async">
+  <figcaption>Monoštor Bridge. Credit: Duna-Dráva Cement.</figcaption>
+</figure>
+<figure>
+  <img src="{{ '/assets/images/evidence/monostor-path.png' | relative_url }}" alt="Separated paved path with blue railings along the cable-stayed bridge" width="2048" height="1536" loading="lazy" decoding="async">
+  <figcaption>Pathway on the Monoštor Bridge. Credit: Pont-Terv.</figcaption>
+</figure>
+</div>
+
+The approximately 600-metre road bridge across the Danube connects Komárom in Hungary with Komárno in Slovakia. Opened in September 2020, the bridge provides pedestrian and cycling facilities alongside its road function. 
+
+This is a road bridge precedent for integrating active transportation into a major river crossing at construction time, with connections into the existing regional trail network.
+
+Sources: [European Commission — opening of the cross-border bridge (2020)](https://ec.europa.eu/futurium/en/transport/opening-eu-funded-cross-border-bridge-connecting-hungary-and-slovakia.html); [Duna-Dráva Cement — Monoštor Bridge](https://www.duna-drava.hu/en/komarom-danube-bridge); [European Climate, Infrastructure and Environment Executive Agency — project inauguration](https://cinea.ec.europa.eu/news-events/news/inauguration-eu-funded-bridge-between-hungary-and-slovakia-2020-09-24_en?prefLang=fi).
+
+## Prater Bridge — Vienna, Austria
+<div class="grid grid-2">
+<figure>
+  <img src="{{ '/assets/images/evidence/prater-path.png' | relative_url }}" alt="Paved pathway under the motorway deck alongside the Danube" width="400" height="225" loading="lazy" decoding="async">
+  <figcaption>Pathway beneath the Prater Bridge. Credit: Mapy.</figcaption>
+</figure>
+<figure>
+  <img src="{{ '/assets/images/evidence/prater-bridge.png' | relative_url }}" alt="Underside of the motorway bridge with a pathway below the roadway" width="472" height="354" loading="lazy" decoding="async">
+  <figcaption>Prater Bridge viewed from the riverbank. Credit: ORF Wien (Vienna).</figcaption>
+</figure>
+</div>
+
+During the 1997 redevelopment of Vienna's Prater motorway bridge over the Danube, steel pedestrian and cycling walkways were suspended below the main bridge structure, with ramps and other connections to the surrounding MUP network.
+
+Source: [City of Vienna — redevelopment and pedestrian/cycling connections, March 6, 1998 (German)](https://presse.wien.gv.at/presse/1998/03/06/goerg-prater-hochstrasse-bei-laufendem-verkehr-erneuert).
 
 ## European Cycling Foundation TEN-T Position Paper
 <figure>
@@ -87,19 +184,6 @@ The report shows that a successful bike–rail system needs three elements worki
 - safe cycling routes feeding stations
 - bicycle-friendly stations with parking and/or bike-share
 - bicycle-friendly trains where onboard carriage is possible and appropriate.
-
-## Ottawa O-Train
-<figure>
-  <img src="{{ 'assets/images/batch_Ottawa_O_Train_Bridge_Over_Hunt_Club.jpg' | relative_url }}" alt="Image showing the O-Train bridge over Hunt Club Road with integrated multi-use pathway">
-  <figcaption>The O-Train has included a parallel multi-use pathway in its bridge design to allow for trail continuity - such as here over Hunt Club Road</figcaption>
-</figure>
-<figure>
-  <img src="{{ 'assets/images/batch_Ottawa_O_Train_Maintenance_Road_2.jpg' | relative_url }}" alt="Image showing the maintenance road doubling as a multi-use path beside the O-Train">
-  <figcaption>The O-Train's construction/maintenance road has been turned into a multi-use path used by hundreds of local residents and long-distance cyclists</figcaption>
-</figure>
-[Ottawa's O-Train](https://www.octranspo.com/en/our-services/o-train-network) shows how maintenance roads can be successfully re-used as a multi-use path. The maintenance road between South Keys and Leitrim stations has been turned into a beautiful pathway that is used by hundreds of local residents and long-distance cyclists each day. After the initial construction of the O-Train the gravel maintenance/construction road was re-surfaced with stone dust to provide a pedestrian and cycling friendly corridor.
-
-The new O-Train bridges have included a parallel multi-use pathway in their design (such as over Hunt Club Road), which allows for a continuous connection from the Osgoode Recreational Trail directly into the City Of Ottawa and National Capital Commission's multi-use trail systems. Planning and building bridges with integrated pathways is crucial to maintaining trail connectivity over large obstacles such as busy roads/highways, ravines, and rivers. The O-Train shows how it can be done.
 
 <div class="share-block">
   <h2>Share this page</h2>

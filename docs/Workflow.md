@@ -1,59 +1,108 @@
-# Workflow
+# Website development workflow
 
-## Current workflow — collaborating with ChatGPT (November 2026)
+This is the recurring workflow for maintaining the Corridor for All website with ChatGPT. The existing Git clone and GitHub are the source of truth. For environment installation or recovery, consult [environment_setup.md](environment_setup.md). See [ChangeLog.md](../ChangeLog.md) at the repository root for development history.
 
-This is the authoritative workflow for source exchange and publication. GitHub and the local Git clone remain the source of truth. ChatGPT works on snapshots; the maintainer reviews, commits and publishes. Do not supply passwords, tokens, private stakeholder information or other secrets in a source archive. This repository is public.
+Run all commands in the VS Code PowerShell terminal at the repository root. The current local preview URL is http://127.0.0.1:4000/AltoMultiModalCorridor/. The public site is https://altomultimodalpathway.github.io/AltoMultiModalCorridor/.
 
-### One-time setup
+## 1. Start a new task (maintainer)
 
-1. Open the existing **Git clone** in VS Code (File > Open Folder). Do not use the unzipped GitHub download as a replacement for the clone; it has no `.git` history. If there is no clone, use `git clone https://github.com/AltoMultiModalPathway/AltoMultiModalCorridor.git` in a suitable parent directory.
-2. In a PowerShell terminal at the repository root run `git status`, `git remote -v`, `git branch --show-current` and `git rev-parse HEAD`. Preserve any local work before changing branches or pulling. On a clean `main`, run `git pull --ff-only origin main`.
-3. Install the initial collaboration files using the supplied bootstrap patch on a new review branch. The supplied snapshot's original base is `2cdf1169d9df046f0424bc6197b6aef620b240fc`. If HEAD differs, request a fresh bootstrap patch instead of forcing it. Save `Alto-workflow-bootstrap.patch` in Downloads. From the repository root, after verifying the clean matching base, run `git switch -c work/workflow-setup`, then `git apply --index --check -- "$HOME/Downloads/Alto-workflow-bootstrap.patch"`. Only if that succeeds, run `git apply --index -- "$HOME/Downloads/Alto-workflow-bootstrap.patch"`. Review `git diff --cached` and preview Jekyll before committing. If the setup branch already exists, inspect it and choose a fresh branch instead of overwriting it. Once reviewed and tested, commit and merge the setup using the publication procedure below (substitute `work/workflow-setup` for `work/branding`).
-4. Check the existing environment with `ruby -v`, `gem -v`, `bundle -v`, and `git --version`. Follow [environment_setup.md](environment_setup.md) if something is missing. Run `bundle check`; if dependencies are missing, use `bundle install` and review any resulting lockfile changes separately.
-5. Confirm the scripts exist and the repository is clean after committing the setup. Use Windows PowerShell 5.1 or PowerShell 7. No additional ZIP utility is required. If local execution policy blocks a trusted, reviewed script, use a process-scoped invocation such as `powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\scripts\Export-Repository.ps1`; do not change machine-wide policy. If organizational policy still blocks it, stop and investigate.
+Stop any running Jekyll server with Ctrl+C. Check the repository:
 
-### Repeat for each task
+```powershell
+git status
+```
 
-**1. Prepare a baseline.** Start on a clean `main`, pull fast-forward only, and create a named review branch (example: `git switch -c work/branding`). A branch is local until pushed. Commit or otherwise preserve existing edits before export; do not discard work just to get a clean status.
+If the working tree is not clean, stop and review the changes; commit or otherwise preserve intended work before proceeding. Do not discard work to obtain a clean status. If another task is in progress, finish or explicitly preserve it first.
 
-**2. Export the source.** From the root in PowerShell:
+On a clean repository, run these commands in sequence, stopping if any fails:
+
+```powershell
+git switch main
+git pull --ff-only origin main
+git branch -vv
+git branch --no-merged main
+```
+
+Review any unmerged branches. A clean working tree does not mean the last task was published. If a previously approved task is listed, inspect its commits and complete its merge and publication (step 7) before starting a new task. Do not merge unfinished or abandoned work automatically.
+
+Check the previous approved review branch explicitly, substituting its actual name:
+
+```powershell
+$previous = 'work/previous-task'
+git log --oneline "main..$previous"
+```
+
+No output means no commits on that branch remain outside `main`. If the branch was intentionally deleted, verify the last approved commit using `git log` and the deployment history instead. Then check the baseline and create a review branch:
+
+```powershell
+git rev-parse main
+git rev-parse origin/main
+$branch = 'work/new-task'
+git switch -c $branch
+git rev-parse HEAD
+git status
+```
+
+The three commit IDs must match and the working tree must be clean. Replace the example branch name with a unique name describing the new task. If the branch already exists, inspect it or choose another name; do not overwrite it. A branch is local until pushed. Keep a note of its name for publication.
+
+## 2. Export and send the task (maintainer)
 
 ```powershell
 .\scripts\Export-Repository.ps1
 ```
 
-The script writes a timestamped ZIP in `.exchange/` and prints its full path and base commit. It uses `git archive HEAD`, which captures committed tracked source and assets, not the `.git` directory, ignored build output or uncommitted edits. The ZIP comment records the full base commit; the filename includes its short form. The assistant should read and preserve that base. If the archive lacks the comment, provide `git rev-parse HEAD` separately. Review the archive before uploading. `.exchange/` is ignored by Git and excluded from Jekyll.
+Verify the printed base commit matches `git rev-parse HEAD` and the approved baseline. Upload the ZIP named in the script output to ChatGPT, together with the change requirements and any supporting files. The ZIP is in `.exchange/`, which is excluded from Git and Jekyll. Review its contents before sharing. The export captures committed tracked files only and records the full baseline commit in the ZIP comment. Never include passwords, credentials or private stakeholder information; the repository is public.
 
-**3. Send a task.** Upload the ZIP and describe the requested changes and acceptance criteria. The assistant must freshly extract it, read README, this workflow and the relevant design/content docs, and stay within scope. Keep all unrelated files byte-identical when possible; preserve filenames, URLs, existing source references and binary assets unless authorized. Append to `ChangeLog.md` (never clobber). Do not claim tests were run unless they actually were. State any deviations, assumptions or remaining tests.
+## 3. Implement and return the change package (assistant)
 
-**4. Receive a change package.** The assistant returns a ZIP containing exactly these two root files:
+Freshly extract the supplied snapshot; verify its ZIP integrity, original commit and presence of previously approved changes. Stop on a baseline discrepancy rather than reapplying earlier work. Read README, this workflow and relevant design/content documents. Record the scope and acceptance criteria, preserve unrelated files, URLs, branding, source references and binary assets unless authorized, and append to `ChangeLog.md` without altering previous entries. Distinguish tests performed from tests pending. Report assumptions, blockers and out-of-scope issues.
 
-- `base-commit.txt`: the original exported full Git commit ID, one line.
-- `changes.patch`: a Git-compatible patch including additions, modifications and explicit deletions, with binary changes encoded if necessary (`git diff --cached --binary --full-index --no-renames`).
+Return an import ZIP with exactly two files at its root:
 
-To generate the patch without access to the real Git history, the assistant may initialize a temporary Git repository from the extracted snapshot, commit the baseline locally, make edits, stage all intended changes and generate the diff against that temporary baseline. Do not substitute the temporary commit ID for the actual exported base. Test the patch against a fresh copy of the input snapshot. A complete modified source ZIP may also be supplied for inspection, but must not be blindly copied over the live clone. Never include `.git`, generated files or secrets. The delivery should list changed files and tests.
+- `base-commit.txt`: the full original exported commit ID on one line (not a temporary repository commit ID).
+- `changes.patch`: Git-compatible additions, modifications and explicit deletions, including binary changes if needed (`git diff --cached --binary --full-index --no-renames`).
 
-**5. Check and import.** Save the returned change-package ZIP into `.exchange/` (or another local directory). On the same clean review branch and base commit, run:
+If necessary, initialize a temporary Git repository from the extracted snapshot, commit that baseline, stage the intended changes and generate the patch. Check the patch against a fresh copy of the source, including applicable Windows line-ending behavior. Never include `.git`, generated site files or secrets. Report changed files, verification results and local acceptance instructions. Do not publish or directly overwrite the live clone.
+
+## 4. Check and import (maintainer)
+
+Download the returned ZIP into `.exchange/`. Do not unzip it. If a trusted script is blocked by execution policy, consult `environment_setup.md`; do not weaken machine-wide policy. Set `$package` to its actual filename, replacing the example below. Confirm you are still on the same clean review branch and baseline:
 
 ```powershell
-.\scripts\Import-Repository.ps1 -PackagePath '.\.exchange\returned-changes.zip' -CheckOnly
-.\scripts\Import-Repository.ps1 -PackagePath '.\.exchange\returned-changes.zip'
+git status
+git rev-parse HEAD
+$package = '.\.exchange\returned-changes.zip'
+.\scripts\Import-Repository.ps1 -PackagePath $package -CheckOnly
 ```
 
-Replace `returned-changes.zip` with the actual name. The script checks the package structure, branch, clean working tree, exact base commit and `git apply --index --check`. It shows a change summary and requires typing `YES` before applying and staging. It does not automatically commit or push, does not extract the archive into the repository, and uses Git's default path safety checks. If the base differs or any check fails, stop, inspect `git status`, and request a new package from a fresh export. Do not use force flags. Review returned code before running it.
+Only when the check reports `Check passed. No changes applied.` run:
 
-**6. Review and preview.** Run:
+```powershell
+.\scripts\Import-Repository.ps1 -PackagePath $package
+```
+
+Type `YES` to accept the staged changes. The script checks the exact baseline, branch, clean working tree and patch; it does not commit or push. If the check fails, stop. Send the error and `git status` to ChatGPT; do not force the import. If HEAD has changed, export a fresh baseline instead.
+
+## 5. Review and preview (maintainer)
 
 ```powershell
 git status
 git diff --cached --stat
+git diff --cached --check
 git diff --cached
+git diff
 bundle exec jekyll serve
 ```
 
-Open http://127.0.0.1:4000/AltoMultiModalCorridor/ (or the URL Jekyll prints). Check desktop/mobile, navigation, breadcrumbs, images and affected content. Restart Jekyll after `_config.yml` changes. Stop with Ctrl+C. Review any unstaged changes as well (`git diff`). Do not publish if checks fail. To abandon an import, first preserve any subsequent work you want to keep; only then, if you intend to discard ALL staged and tracked working-tree edits on this review branch, run `git restore --source=HEAD --staged --worktree -- .` from the root. It does not remove unrelated untracked files; inspect those separately. No forced resets or cleans.
+Review the staged and unstaged changes by opening the website locally at:
 
-**6a. Verify stylesheet versioning and SEO when affected.** Stop any running Jekyll server before the following two full builds. Run in PowerShell at the repository root:
+```
+http://127.0.0.1:4000/AltoMultiModalCorridor/
+```
+
+Stop if an unexpected file or whitespace error is reported. Open the local preview URL above (or the URL printed by Jekyll). Review the requested changes, affected internal links, images, documents, navigation, desktop/mobile layout and browser titles. Click repaired links from their source pages and verify the destination; check new source links and photo credits on evidence pages. For a full link audit, check all public page permalinks, shared navigation and breadcrumbs, links, image/download paths, anchors and generated HTML (including the project base URL). Record any tests that cannot be run. Restart Jekyll after `_config.yml` changes. Stop the server with Ctrl+C when finished. Do not publish until the task passes acceptance.
+
+For changes affecting SEO or CSS, stop Jekyll and run two builds:
 
 ```powershell
 bundle exec jekyll build
@@ -63,181 +112,80 @@ bundle exec jekyll build
 Select-String -Path .\_site\index.html -Pattern 'site\.css\?v=\d+'
 ```
 
-Stop if either build fails. Compare the numeric version values (they should differ across the two builds); check the new title and descriptions include the intended terminology. Inspect an interior page too. Start Jekyll again, open the website, and confirm the versioned CSS request succeeds and the layout is unchanged. After deployment, use Firefox View Page Source (Ctrl+U) or Network tools to inspect the current HTML and stylesheet request; compare the live version to the previous deployed version, not to the local build timestamp. Check social previews with the platform's preview/refresh tools as needed. Browser cache versioning does not refresh a social platform's own cached preview.
+Stop if either build fails. Verify metadata on the affected pages, and verify that the stylesheet version changes between builds. Start Jekyll again if needed and verify the versioned CSS request succeeds.
 
-**7. Commit and publish.** When satisfied, stage any additional approved edits explicitly and commit with a descriptive message. On clean `main`, pull latest changes, merge the review branch (fast-forward only; if it fails, stop and reconcile rather than force), and push `main`. Example:
+## 6. Refine or approve (maintainer)
+
+If more changes are needed, stop Jekyll. Review the imported changes and commit the current intended work locally on the SAME review branch before exporting again. Do not merge or push. For example:
 
 ```powershell
-git commit -m "Update website branding"
+git status
+git diff --cached --check
+git commit -m "Record first implementation for refinement"
+git status
+.\scripts\Export-Repository.ps1
+```
+
+The working tree must be clean before exporting; explicitly stage any additional intended edits before committing. If all intended edits are already committed, skip the commit. Upload the new ZIP with feedback and repeat steps 3–5. The new package must target the new baseline. Local commits are not publication. If you do not want to keep an import, preserve any valuable work first and discuss how to discard only the intended changes; never force-reset or clean the repository indiscriminately.
+
+## 7. Commit, merge and publish (maintainer)
+
+Only when satisfied and all required acceptance checks pass, stop Jekyll and run:
+
+```powershell
+git status
+git diff --cached --check
+git branch --show-current
+```
+
+Confirm the branch and stage any additional approved edits explicitly. Commit staged changes with a descriptive message (skip the commit if all approved changes were already committed):
+
+```powershell
+git commit -m "Update evidence and development workflow"
+git status
+```
+
+With the review branch clean, set `$branch` to its actual name (the example below must match your task). Run each command only if the preceding one succeeded:
+
+```powershell
+$branch = 'work/new-task'
+$approved = git rev-parse HEAD
 git switch main
 git pull --ff-only origin main
-git merge --ff-only work/branding
+git merge --ff-only $branch
+git status
+git rev-parse HEAD
+```
+
+If the fast-forward merge fails, stop and reconcile instead of forcing it. Confirm the working tree is clean and HEAD equals `$approved`. If main has moved beyond the reviewed commit, stop and review the resulting baseline rather than publishing unreviewed changes. Then publish:
+
+```powershell
 git push origin main
 ```
 
-Verify GitHub Pages deployment in GitHub and visit the public website. The maintainer alone decides when to publish. If deployment is configured differently, follow the actual repository settings. Keep the URL and repository name unchanged unless a separate migration is approved.
+Verify the push and the final repository state (a successful local commit is not a deployment):
 
-### Acceptance test for the new workflow
-
-On a clean review branch after committing the bootstrap files: export a ZIP, verify that it contains source and assets but not `.git`, `.exchange`, or `_site`; ask the assistant for a harmless documentation-only test patch against that base; run `-CheckOnly` and verify no change; import, inspect the staged diff, then commit or deliberately discard the test. Try re-importing with staged changes (must refuse) and with a different base (must refuse). Finally preview Jekyll. Windows execution and these round-trip checks must be confirmed by the maintainer before treating the workflow as operational.
-
----
-
-## Historical guidance — original MVP implementation
-
-The following is the original workflow retained for reference. Its immediate next steps refer to the initial website build, not current outstanding work.
-
-## Immediate next steps
-
-### 1. Open the local site in your browser
-
-After `bundle exec jekyll serve`, Jekyll usually prints a local URL in the terminal, typically:
-
-```text
-http://127.0.0.1:4000/
+```powershell
+git fetch origin
+git rev-parse main
+git rev-parse origin/main
+git log -1 --oneline
+git log --oneline "main..$branch"
+git status
 ```
 
-Open that and click through the main pages:
+Both commit IDs must equal `$approved`; the branch log must be empty and `main` must be clean. If not, stop and investigate. Only the maintainer authorizes publication.
 
-- Home
-- The Case
-- Issues & Solutions
-- Evidence
-- Updates
-- Get Involved
-- FAQ
-- Contact
-- Privacy
+## 8. Verify the live site (maintainer)
 
-What you are checking right now is:
+Check the latest Pages deployment at https://github.com/AltoMultiModalPathway/AltoMultiModalCorridor/actions and confirm it corresponds to the published commit. Visit the public website and review the affected pages, links and assets. Refresh normally first; Ctrl+F5 can help diagnose stale browser content. Use Firefox View Page Source (Ctrl+U) or Network tools to inspect the generated metadata and stylesheet URL if needed. Compare the live CSS version with the previous deployed version, not the local timestamp. Verify social previews separately when relevant; social platforms have their own caches. Report the approved commit ID, successful push, matching deployment and public-site verification separately. Send terminal output to ChatGPT; do not treat a local preview or commit as publication. Leave the local checkout on clean `main` ready for the next task.
 
-- header renders
-- footer renders
-- navigation links work
-- breadcrumbs appear on interior pages
-- no broken layouts
-- no missing assets/CSS
+## Daily reference
 
-### 2. Fix any obvious skeleton issues first
+New task: clean main → pull → check previous branch merged and baseline matches origin → new review branch → export → upload.
 
-Before writing a lot of content, confirm:
+Returned package: check-only → import → review → Jekyll preview.
 
-- nav labels are correct
-- URLs are correct
-- page titles look right
-- Markdown content is rendering properly
-- spacing/typography is acceptable for a first pass
+Refinement: commit locally on the same review branch → export → upload again.
 
-If anything is broken, fix the shell now while the site is still small.
-
-## After the skeleton is verified
-
-### 3. Start implementing the MVP content in the agreed order
-
-Use the build order from `ContentPlan.md` and `ImplementationPlan.md`.
-
-Go in this sequence:
-
-1. `index.md`
-2. `the-case/index.md`
-3. `the-case/what-is-proposed.md`
-4. `the-case/why-it-matters.md`
-5. `issues-and-solutions/index.md`
-6. `issues-and-solutions/concerns.md`
-7. `issues-and-solutions/how-the-trail-helps.md`
-8. `evidence/index.md`
-9. `evidence/research.md`
-10. `updates/index.md`
-11. `updates/timeline.md`
-12. `get-involved/index.md`
-13. `get-involved/take-action.md`
-14. `faq.md`
-15. `contact.md`
-16. `privacy.md`
-
-That gives you a usable MVP without waiting for every page to be perfect.
-
-## Recommended working pattern in VS Code
-
-For each page:
-
-### A. Open the corresponding entry in `ContentPlan.md`
-
-Use that as the brief:
-
-- purpose
-- primary persona
-- key messages
-- required content blocks
-- CTA
-- dependencies
-
-### B. Draft the page in Markdown
-
-Start with:
-
-- page title
-- short summary/standfirst
-- 3–5 major sections
-- CTA at the bottom
-
-### C. Refresh browser and inspect
-
-Look for:
-
-- scanability
-- heading structure
-- link clarity
-- whether the page actually serves its persona
-
-### D. Commit page-by-page or section-by-section
-
-That will keep source control clean.
-
-## What I would do first
-
-Start with these three pages before anything else:
-
-1. **Home**  
-   Because it sets the tone and validates the overall IA.
-
-2. **What Is Proposed?**  
-   Because that is the core explanatory page and will reduce ambiguity everywhere else.
-
-3. **Why It Matters**  
-   Because it begins to make the case and will likely feed copy into several other pages.
-
-## Practical checkpoint after that first trio
-
-Once those three pages are drafted, review:
-
-- Does the proposition feel clear?
-- Does the tone feel credible rather than over-advocacy-heavy?
-- Is the navigation still the right shape?
-- Are you happy with the visual hierarchy?
-
-That is your first meaningful design/content milestone.
-
-## Suggested source-control approach
-
-At this stage, make commits like:
-
-- `Initialize Jekyll site skeleton`
-- `Draft homepage MVP content`
-- `Draft The Case landing page`
-- `Draft What Is Proposed page`
-- `Draft Why It Matters page`
-
-That will make rollback and review much easier.
-
-## My recommendation for your very next action
-
-Open `index.md` and start drafting the homepage using the content brief from `ContentPlan.md`.
-
-A good practical sequence is:
-
-1. draft homepage headline + subhead
-2. add the homepage section headings
-3. fill each section with placeholder or first-pass copy
-4. preview in browser
-5. refine structure before polishing wording
+Approved: commit → switch main → pull → fast-forward merge → push → verify main, origin/main and approved commit match → verify deployment and live site.

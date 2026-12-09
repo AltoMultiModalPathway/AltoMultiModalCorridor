@@ -20,7 +20,7 @@ The multi-use pathway would run parallel to the rail line in segments where it i
 
 Additionally, bridges and valley crossings which are already part of the Alto rail route could be re-used by the pathway to provide enhanced connectivity where none exists today (or there are long detours).
 
-The re-use of maintenance roads as pathways and the integration of pathways into bridges and valley crossings already exists along many rail lines today. You can read more in the [evidence section]({{ '/evidence/research/' | relative_url }}).
+The re-use of maintenance roads as pathways and the integration of pathways into bridges and valley crossings already exists along many rail lines today. You can read more in the [evidence section]({{ '/evidence/' | relative_url }}).
 
 The idea is not to redefine Alto’s core purpose as an intercity rail system, but to enhance the corridor so it also serves the communities it passes through.
 

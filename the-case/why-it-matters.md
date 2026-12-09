@@ -31,7 +31,7 @@ There is also an important spatial consideration. New rail corridors—especiall
 
 Considering a pathway alongside the corridor creates an opportunity to maintain or enhance connectivity, ensuring that the corridor links places rather than unintentionally dividing them.
 
-Timing matters as well. It is generally more practical and cost-effective to consider complementary uses—such as pathways, crossings, and connections—during the planning and design phase, when corridor geometry, access points, and interfaces are still flexible. Retrofitting these elements later can be more complex, more expensive, and less effective. Early consideration does not guarantee implementation, but it keeps the option open and allows it to be evaluated alongside other corridor priorities (see the [evidence section]({{ '/evidence/research/' | relative_url }})).
+Timing matters as well. It is generally more practical and cost-effective to consider complementary uses—such as pathways, crossings, and connections—during the planning and design phase, when corridor geometry, access points, and interfaces are still flexible. Retrofitting these elements later can be more complex, more expensive, and less effective. Early consideration does not guarantee implementation, but it keeps the option open and allows it to be evaluated alongside other corridor priorities (see the [evidence section]({{ '/evidence/' | relative_url }})).
 
 Importantly, this is not about changing Alto’s core purpose. The primary function of the project remains high-speed rail. 
 

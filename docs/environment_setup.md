@@ -45,3 +45,13 @@ When you've pushed the site to github you can access it on github at:
 ```
 https://altomultimodalpathway.github.io/AltoMultiModalCorridor/
 ```
+
+## Script execution troubleshooting
+
+The collaboration scripts are already installed in the Git clone. If Windows PowerShell blocks a trusted, reviewed script, use a process-scoped invocation such as:
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\scripts\Export-Repository.ps1
+```
+
+Do not change machine-wide execution policy. If organizational policy still blocks it, stop and investigate. See [Workflow.md](Workflow.md) for ordinary development, not the initial setup procedure above.

@@ -184,10 +184,8 @@ A journalist, policy analyst, academic, public-interest researcher, or partner o
 ### Evidence
 - URL: `/evidence/`
 - Purpose: back up the site’s claims with sources, examples, and downloadable material
-- Subpages:
-  - Research
-  - Case Studies
-  - Downloads
+- Current implementation: `/evidence/` contains both research and case studies. Link to this implemented route, not to the planned research, case-study or download subpages until those exist.
+- Possible future subpages: Research, Case Studies, Downloads.
 
 ### Updates
 - URL: `/updates/`
@@ -279,6 +277,7 @@ Each major section should have a landing page with:
 - case studies
 - downloadable artifacts
 - dates and context
+- For infrastructure precedents, distinguish direct rail examples from transferable road/airport designs, give authoritative source links and a separately labelled relevance-to-Alto interpretation; qualify unverified claims. Include descriptive alternative text and photo credits, and do not assume that a precedent proves site-specific safety or feasibility.
 
 ### What belongs on action pages
 - clear asks
