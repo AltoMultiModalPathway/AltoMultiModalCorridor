@@ -1,5 +1,5 @@
 title: "Corridor for All / Un corridor pour tous"
-description: "High-Speed Rail. Human-Speed Trail. Train à grande vitesse. Sentier à échelle humaine — advocating for a multimodal pathway alongside the proposed Alto high-speed rail corridor."
+description: "High-Speed Rail. Human-Speed Trail. Train à grande vitesse. Sentier à échelle humaine — advocating for a multi-use pathway alongside the proposed Alto high-speed rail corridor."
 brand:
   name_en: "Corridor for All"
   name_fr: "Un corridor pour tous"
@@ -23,7 +23,9 @@ defaults:
       path: ""
     values:
       layout: page
-      image: "/assets/images/Multimodal_pathway_conceptual_image.png"
+      image:
+        path: "/assets/images/Multimodal_pathway_conceptual_image.png"
+        alt: "Conceptual illustration of high-speed rail and a parallel multi-use pathway"
 
 # Development-only tooling is not part of the published website.
 exclude:

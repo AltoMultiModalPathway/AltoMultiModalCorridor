@@ -1,16 +1,16 @@
 ---
 title: Updates
-description: Updates on Corridor for All / Un corridor pour tous and links to current Alto project timelines and developments.
+description: Updates on Corridor for All / Un corridor pour tous and the proposed Alto multi-use pathway, with links to project timelines and developments.
 permalink: /updates/
 section_title: Updates
 section_url: /updates/
 ---
 
-<p>We are continuing our advocacy work and are lobbying decision makers to add a multimodal pathway to the Alto project and make sure that local benefits are added to the Alto project mandate. Our advocacy work is expected to continue as the Alto project progresses.</p>
+<p>We are continuing our advocacy work and are lobbying decision makers to add a multi-use pathway to the Alto project and make sure that local benefits are added to the Alto project mandate. Our advocacy work is expected to continue as the Alto project progresses.</p>
 
 On June 22, 2026 Alto released its [What We Heard Report](https://www.altotrain.ca/en/public-consultation). This Public Consultation Report is Alto's summary of feedback gathered during the first phase of their public consultation process, as well as through Indigenous consultation activities that were conducted from October 2025 through June 2026 across the Toronto–Québec City Corridor.
 
-While the What We Heard report acknowledges many of the stakeholder concerns, it does so in a fragmented manner which systematically minimizes their commonality. The report fails to treat community severance, trail continuity, municipal costs, the non-station community benefit gap and a parallel multimodal pathway as interconnected corridor-wide policy issues. In our view these are all "Local Benefits" issues that must be addressed in a cohesive way. 
+While the What We Heard report acknowledges many of the stakeholder concerns, it does so in a fragmented manner which systematically minimizes their commonality. The report fails to treat community severance, trail continuity, municipal costs, the non-station community benefit gap and a parallel multi-use pathway as interconnected corridor-wide policy issues. In our view these are all "Local Benefits" issues that must be addressed in a cohesive way.
 
 The What We Heard report states that the Project Outcomes are:
 1. Significantly increase intercity rail passengers

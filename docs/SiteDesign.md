@@ -21,8 +21,24 @@ The initiative uses these exact names and taglines:
 - `_config.yml` holds the authoritative `brand` fields for visible names and taglines, plus the combined `title` and description used by Jekyll SEO. Keep metadata and documentation consistent if the branding changes.
 - The homepage retains its descriptive proposal heading, conceptual illustration, existing copy and calls to action. Use the existing colour palette and typography; no new logo is required for this phase.
 - The header retains its navigation and utility links; on wider screens the bilingual name occupies its own row above the navigation. At smaller widths the layout stacks and wraps naturally.
-- Update campaign-name references in metadata and project documentation. Preserve references to Alto as the rail project and to the physical multimodal trail. Existing downloadable documents, illustrations, email address, GitHub identity and all published URLs remain unchanged.
+- Update campaign-name references in metadata and project documentation. Preserve references to Alto as the rail project and to the physical multi-use trail. Preserve existing downloadable PDFs, illustrations, email address, GitHub identity and all published URLs.
 - This is a bilingual brand identity, not a full French-language translation. The existing site content and navigation remain in English.
+
+---
+
+## Terminology and search presentation (2026-12-09)
+
+- Use **multi-use pathway (MUP)** for the proposed public facility, introducing the abbreviation on the homepage and the proposal page. Use **multi-use trail** or **multi-use path** where natural, especially when describing existing facilities. Use lowercase in prose and title case in headings. Use a hyphen in `multi-use`.
+- Retain **multimodal transportation corridor**, **multimodal corridor** and **multimodal integration** when describing the combined rail and active transportation system. Do not imply that the pathway alone is the whole corridor.
+- Keep the approved bilingual names, taglines and English-first visual hierarchy unchanged. For a future French translation, use *sentier polyvalent* for the pathway and *corridor de transport multimodal* for the combined corridor.
+- Align the visible proposal heading, relevant page titles, descriptions, summaries, and descriptive image alternative text with the terminology. The existing `{% seo %}` tag in `_layouts/default.html` generates search and social metadata (including Open Graph and Twitter card data) from `_config.yml` and page front matter. Preserve canonical URLs and the default preview image path; use descriptive image alt metadata. Do not add a meta-keywords tag or duplicate manually generated SEO tags. Use natural, relevant words rather than keyword stuffing.
+- Preserve direct quotations, source titles, published permalinks, GitHub repository identity, asset filenames, email address and historical change log entries. Existing binary images and PDFs are not rewritten in this phase; they may still contain legacy wording. Update living advocacy text, including the downloadable editable email template, but do not silently revise archived source documents. The example directory name in historical plans is not a migration instruction.
+
+## Stylesheet cache versioning (2026-12-09)
+
+- The shared `_layouts/default.html` layout loads `assets/css/site.css` using `relative_url` followed by `?v={{ site.time | date: '%s' }}`. Jekyll's build time supplies a Unix timestamp. This keeps the same asset path (including the project base URL) while giving normal successive builds a new stylesheet URL. It does not require a custom plugin or a manual version increment.
+- This deliberately versions the stylesheet on every full build, even when CSS has not changed. A normal reload after deployment fetches the current stylesheet once the visitor receives the new HTML. It cannot invalidate a cached HTML document or a separately cached social preview; old HTML may still need to refresh. Restart Jekyll after configuration changes and use a full build rather than incremental mode for acceptance tests.
+- Verify generated HTML has a numeric `v` query value, that all pages use the same value within a build, that separate builds at least one second apart produce different values, and that the versioned CSS URL returns the unchanged stylesheet locally and after deployment. See [Workflow.md](Workflow.md) for commands.
 
 ---
 
@@ -30,8 +46,8 @@ The initiative uses these exact names and taglines:
 
 The site should:
 
-- explain the multimodal trail concept clearly and credibly
-- support advocacy for considering a multimodal trail alongside the proposed Alto high-speed rail project
+- explain the multi-use trail concept clearly and credibly
+- support advocacy for considering a multi-use trail alongside the proposed Alto high-speed rail project
 - help different audiences quickly find the information they need
 - present evidence, concerns, and tradeoffs honestly
 - convert interest into concrete action

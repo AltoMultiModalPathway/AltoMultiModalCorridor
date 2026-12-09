@@ -1,22 +1,22 @@
 ---
-title: What Is Proposed?
-description: A plain-language explanation of the proposal to add a multimodal pathway alongside the Alto high-speed rail corridor where feasible and beneficial.
+title: What Is the Proposed Multi-Use Pathway?
+description: A plain-language explanation of the proposal to add a multi-use pathway alongside the Alto high-speed rail corridor where feasible and beneficial.
 permalink: /the-case/what-is-proposed/
 section_title: The Case
 section_url: /the-case/
 ---
 <figure>
-  <img src="{{ '/assets/images/Multimodal_pathway_what_is_proposed.png' | relative_url }}" alt="What is proposed for the multimodal pathway. Image showing High Speed rail and adjacent multimodal pathway with text reading 'trail connections', 'recreation and commuting', 'access and tourism', and 'linking local communities'. Wakers and cyclists enjoying active transportation alongside the rail line. Graphics for 'Regional Spine', 'Trail Networks', 'Consistent and Gentle Grade' and 'Local Benefits'">
+  <img src="{{ '/assets/images/Multimodal_pathway_what_is_proposed.png' | relative_url }}" alt="What is proposed for the multi-use pathway. Image showing High Speed rail and adjacent multi-use pathway with text reading 'trail connections', 'recreation and commuting', 'access and tourism', and 'linking local communities'. Walkers and cyclists enjoying active transportation alongside the rail line. Graphics for 'Regional Spine', 'Trail Networks', 'Consistent and Gentle Grade' and 'Local Benefits'">
 </figure>
 
-The proposal is to consider a multimodal pathway as a complementary public-benefit feature alongside the Alto high-speed rail corridor. This pathway would support year-round activities such as:
+The proposal is to consider a multi-use pathway (MUP) as a complementary public-benefit feature alongside the Alto high-speed rail corridor. This pathway would support year-round activities such as:
 - cycling 
 - walking
 - running and jogging
 - skiing
 - and other forms of active mobility
 
-The multimodal pathway would run parallel to the rail line in segments where it is feasible and beneficial. The Alto corridor already has maintenance roads planned next to the rail line - these could be re-used as part of the pathway. 
+The multi-use pathway would run parallel to the rail line in segments where it is feasible and beneficial. The Alto corridor already has maintenance roads planned next to the rail line - these could be re-used as part of the pathway.
 
 Additionally, bridges and valley crossings which are already part of the Alto rail route could be re-used by the pathway to provide enhanced connectivity where none exists today (or there are long detours).
 
@@ -33,7 +33,7 @@ This proposal is closely tied to the broader Alto discussion because it addresse
 - support regional trail networks 
 - provide a tangible asset for communities regardless of whether they have a station.
 
-Further - for maximum effectiveness a multimodal pathway would be supported by bicycle friendly trains, stations, and connections to the stations. We propose practical measures that improve rail access by bike, including
+Further - for maximum effectiveness a multi-use pathway would be supported by bicycle friendly trains, stations, and connections to the stations. We propose practical measures that improve rail access by bike, including
 - bicyle spaces on trains (EU regulations currently require a minimum of 4 per train)
 - abundant, secure covered bike parking at the stations (similar to what exists at many stations in the Netherlands and Germany)
 - shared bicycles and bike share
@@ -45,7 +45,7 @@ Bicycles are not a fringe add-on; they are a station-access mode that can be des
 
 It is important to be clear about what is being proposed—and what is not. This is not a finished engineering design. There are real constraints—technical, environmental, operational, and spatial—that would need to be evaluated case by case. 
 
-The proposal also does not claim that a multimodal pathway would resolve all concerns associated with a project of this scale. Rather, it is intended as a practical, evidence-informed option that could address some of those concerns if considered early enough in the design process.
+The proposal also does not claim that a multi-use pathway would resolve all concerns associated with a project of this scale. Rather, it is intended as a practical, evidence-informed option that could address some of those concerns if considered early enough in the design process.
 
 <div class="callout">
   <h2>Next step</h2>

@@ -19,6 +19,10 @@ This file is intended for source control and ongoing editorial management. It tr
 
 ---
 
+## Terminology standard
+
+Follow [SiteDesign.md](SiteDesign.md#terminology-and-search-presentation-2026-12-09): use multi-use pathway (MUP) for the physical trail, multi-use trail/path where appropriate, and multimodal transportation corridor for the integrated rail-and-pathway system. Keep established source titles and quotations, asset names and URLs unchanged. Apply the standard to living page copy, metadata, descriptive image alt text and editable advocacy templates.
+
 ## Content Principles
 
 The site content should follow these principles:
@@ -129,7 +133,7 @@ Track whether each page needs:
 Orient first-time visitors quickly, explain the idea in plain language, and route users to the right next step.
 
 ### Key Messages
-- This site advocates for considering a multimodal trail alongside the Alto corridor.
+- This site advocates for considering a multi-use trail alongside the Alto corridor.
 - The idea is a public-benefit complement to the broader HSR project.
 - This is a live issue and there is value in engaging now.
 

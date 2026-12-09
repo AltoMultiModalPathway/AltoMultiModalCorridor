@@ -1,18 +1,18 @@
 ---
 title: How the Trail Helps
-description: Concern-by-concern explanation of where a multimodal pathway may help address stakeholder concerns, where it does not, and what still requires study.
+description: Concern-by-concern explanation of where a multi-use pathway may help address stakeholder concerns, where it does not, and what still requires study.
 permalink: /issues-and-solutions/how-the-trail-helps/
 section_title: Issues & Solutions
 section_url: /issues-and-solutions/
 ---
 
 <figure>
-  <img src="{{ '/assets/images/Multimodal_pathway_how_the_trail_helps_wide_aspect_ratio.png' | relative_url }}" alt="Evidence based, source-backed">
+  <img src="{{ '/assets/images/Multimodal_pathway_how_the_trail_helps_wide_aspect_ratio.png' | relative_url }}" alt="How a multi-use pathway could help communities along the rail corridor">
 </figure>
 
 ## A disciplined argument
 
-A multimodal pathway alongside the Alto corridor is not presented as a universal solution. It does not resolve all concerns associated with a project of this scale.
+A multi-use pathway alongside the Alto corridor is not presented as a universal solution. It does not resolve all concerns associated with a project of this scale.
 
 Our purpose here is practical:
 
@@ -234,7 +234,7 @@ A pathway can contribute to a more balanced outcome:
 
 ## Bottom line
 
-A multimodal pathway is not a universal solution.
+A multi-use pathway is not a universal solution.
 
 However, it is a practical, evidence-informed option that may:
 

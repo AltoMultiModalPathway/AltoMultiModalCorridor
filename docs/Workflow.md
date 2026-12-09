@@ -53,6 +53,18 @@ bundle exec jekyll serve
 
 Open http://127.0.0.1:4000/AltoMultiModalCorridor/ (or the URL Jekyll prints). Check desktop/mobile, navigation, breadcrumbs, images and affected content. Restart Jekyll after `_config.yml` changes. Stop with Ctrl+C. Review any unstaged changes as well (`git diff`). Do not publish if checks fail. To abandon an import, first preserve any subsequent work you want to keep; only then, if you intend to discard ALL staged and tracked working-tree edits on this review branch, run `git restore --source=HEAD --staged --worktree -- .` from the root. It does not remove unrelated untracked files; inspect those separately. No forced resets or cleans.
 
+**6a. Verify stylesheet versioning and SEO when affected.** Stop any running Jekyll server before the following two full builds. Run in PowerShell at the repository root:
+
+```powershell
+bundle exec jekyll build
+Select-String -Path .\_site\index.html -Pattern 'site\.css\?v=\d+','<title>','name="description"','og:title','og:description','og:image','twitter:card'
+Start-Sleep -Seconds 2
+bundle exec jekyll build
+Select-String -Path .\_site\index.html -Pattern 'site\.css\?v=\d+'
+```
+
+Stop if either build fails. Compare the numeric version values (they should differ across the two builds); check the new title and descriptions include the intended terminology. Inspect an interior page too. Start Jekyll again, open the website, and confirm the versioned CSS request succeeds and the layout is unchanged. After deployment, use Firefox View Page Source (Ctrl+U) or Network tools to inspect the current HTML and stylesheet request; compare the live version to the previous deployed version, not to the local build timestamp. Check social previews with the platform's preview/refresh tools as needed. Browser cache versioning does not refresh a social platform's own cached preview.
+
 **7. Commit and publish.** When satisfied, stage any additional approved edits explicitly and commit with a descriptive message. On clean `main`, pull latest changes, merge the review branch (fast-forward only; if it fails, stop and reconcile rather than force), and push `main`. Example:
 
 ```powershell

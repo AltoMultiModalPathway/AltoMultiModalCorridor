@@ -1,12 +1,12 @@
 ---
 title: Evidence & Research
-description: Evidence section with source-backed material, examples, and research supporting multimodal pathways, bicycle-friendly trains, and bicycle-friendly stations.
+description: Evidence section with source-backed material, examples, and research supporting multi-use pathways, bicycle-friendly trains, and bicycle-friendly stations.
 permalink: /evidence/
 section_title: Evidence
 section_url: /evidence/
 ---
 <figure>
-  <img src="{{ '/assets/images/Multimodal_pathway_evidence_wide_aspect.png' | relative_url }}" alt="Evidence based, source-backed">
+  <img src="{{ '/assets/images/Multimodal_pathway_evidence_wide_aspect.png' | relative_url }}" alt="Evidence and research supporting the multi-use pathway proposal">
 </figure>
 
 ## F1 Bicycle Highway 
@@ -39,7 +39,7 @@ The [F3 Bicycle Highway](https://www.werkenaandering.be/en/working-on/cycling-in
 - Cycle highways along TEN-T railroad lines… have already proven to be successful. 
 - Many transport corridors already include service roads for maintenance or access. These can be reused for cycling at low cost. Design maintenance corridors once — use them twice.
 - Safe, direct, connected and continuous routes are needed. Missing crossings or continuity can make cycling non-viable, even if infrastructure exists nearby. 
-- Without a multimodal pathway being designed in early
+- Without a multi-use pathway being designed in early
   - corridors become barriers
   - existing trails can be destroyed
   - crossings become inadequate
@@ -73,7 +73,7 @@ report shows that the best bicycle–rail systems do not rely on just one featur
  - everyday commuters—who are often best served by safe station access, strong bike parking, and bike sharing
  - and recreational holiday travellers, for whom the ability to bring a non-dismantled bicycle on the train is especially important
  
-  The report supports a three-part approach: multimodal pathways and local cycling networks to feed stations, bicycle-friendly stations to solve first/last-mile access, and bicycle-friendly trains to support longer-distance, one-off, and tourism trips.
+  The report supports a three-part approach: multi-use pathways and local cycling networks to feed stations, bicycle-friendly stations to solve first/last-mile access, and bicycle-friendly trains to support longer-distance, one-off, and tourism trips.
 
 ## International Transport Forum - Integrating Urban Public Transport Systems and Cycling: Summary and Conclusions
 <figure>
@@ -90,16 +90,16 @@ The report shows that a successful bike–rail system needs three elements worki
 
 ## Ottawa O-Train
 <figure>
-  <img src="{{ 'assets/images/batch_Ottawa_O_Train_Bridge_Over_Hunt_Club.jpg' | relative_url }}" alt="Image showing the O-Train bridge over Hunt Club Road with integrated multimodal pathway">
-  <figcaption>The O-Train has included a parallel multimodal pathway in its bridge design to allow for trail continuity - such as here over Hunt Club Road</figcaption>
+  <img src="{{ 'assets/images/batch_Ottawa_O_Train_Bridge_Over_Hunt_Club.jpg' | relative_url }}" alt="Image showing the O-Train bridge over Hunt Club Road with integrated multi-use pathway">
+  <figcaption>The O-Train has included a parallel multi-use pathway in its bridge design to allow for trail continuity - such as here over Hunt Club Road</figcaption>
 </figure>
 <figure>
-  <img src="{{ 'assets/images/batch_Ottawa_O_Train_Maintenance_Road_2.jpg' | relative_url }}" alt="Image showing the maintenance road doubling as a multi-modal path beside the O-Train">
-  <figcaption>The O-Train's construction/maintenance road has been turned into a multimodal path used by hundreds of local residents and long-distance cyclists</figcaption>
+  <img src="{{ 'assets/images/batch_Ottawa_O_Train_Maintenance_Road_2.jpg' | relative_url }}" alt="Image showing the maintenance road doubling as a multi-use path beside the O-Train">
+  <figcaption>The O-Train's construction/maintenance road has been turned into a multi-use path used by hundreds of local residents and long-distance cyclists</figcaption>
 </figure>
-[Ottawa's O-Train](https://www.octranspo.com/en/our-services/o-train-network) shows how maintenance roads can be successfully re-used as a multimodal path. The maintenance road between South Keys and Leitrim stations has been turned into a beautiful pathway that is used by hundreds of local residents and long-distance cyclists each day. After the initial construction of the O-Train the gravel maintenance/construction road was re-surfaced with stone dust to provide a pedestrian and cycling friendly corridor. 
+[Ottawa's O-Train](https://www.octranspo.com/en/our-services/o-train-network) shows how maintenance roads can be successfully re-used as a multi-use path. The maintenance road between South Keys and Leitrim stations has been turned into a beautiful pathway that is used by hundreds of local residents and long-distance cyclists each day. After the initial construction of the O-Train the gravel maintenance/construction road was re-surfaced with stone dust to provide a pedestrian and cycling friendly corridor.
 
-The new O-Train bridges have included a parallel multimodal pathway in their design (such as over Hunt Club Road), which allows for a continuous connection from the Osgoode Recreational Trail directly into the City Of Ottawa and National Capital Commission's multi-use trail systems. Planning and building bridges with integrated pathways is crucial to maintaining trail connectivity over large obstacles such as busy roads/highways, ravines, and rivers. The O-Train shows how it can be done.
+The new O-Train bridges have included a parallel multi-use pathway in their design (such as over Hunt Club Road), which allows for a continuous connection from the Osgoode Recreational Trail directly into the City Of Ottawa and National Capital Commission's multi-use trail systems. Planning and building bridges with integrated pathways is crucial to maintaining trail connectivity over large obstacles such as busy roads/highways, ravines, and rivers. The O-Train shows how it can be done.
 
 <div class="share-block">
   <h2>Share this page</h2>

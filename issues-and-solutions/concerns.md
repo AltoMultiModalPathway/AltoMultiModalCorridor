@@ -6,7 +6,7 @@ section_title: Issues & Solutions
 section_url: /issues-and-solutions/
 ---
 <figure>
-  <img src="{{ '/assets/images/Multimodal_pathway_issues_and_concerns_wide_aspect_ratio.png' | relative_url }}" alt="Evidence based, source-backed">
+  <img src="{{ '/assets/images/Multimodal_pathway_issues_and_concerns_wide_aspect_ratio.png' | relative_url }}" alt="Issues and concerns about the high-speed rail corridor">
 </figure>
 
 ## Stakeholder concerns
@@ -52,7 +52,7 @@ From the extensive study [Rails-with-Trails: Lessons Learned](https://railroads.
 - increased maintenance complexity
 - risk of more trespassing if design is poor.
 
-A persuasive multimodal-pathway proposal should therefore show:
+A persuasive multi-use pathway proposal should therefore show:
 
 - corridor width and future rail capacity are protected
 - fencing and separation are serious
@@ -62,6 +62,6 @@ A persuasive multimodal-pathway proposal should therefore show:
 
 <div class="callout">
   <h2>Next step</h2>
-  <p>A multimodal pathway cannot address all of these concerns, but it can help with some.</p>
+  <p>A multi-use pathway cannot address all of these concerns, but it can help with some.</p>
   <p><a class="button button-primary" href="{{ '/issues-and-solutions/how-the-trail-helps/' | relative_url }}">How the Trail Helps</a></p>
 </div>

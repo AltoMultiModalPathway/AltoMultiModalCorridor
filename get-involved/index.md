@@ -1,6 +1,6 @@
 ---
 title: Get Involved
-description: Practical ways to support the campaign, contact decision-makers, and share information about the multimodal pathway proposal.
+description: Practical ways to support the campaign, contact decision-makers, and share information about the multi-use pathway proposal.
 permalink: /get-involved/
 section_title: Get Involved
 section_url: /get-involved/
@@ -38,7 +38,7 @@ section_url: /get-involved/
   - [Quebec](https://www.ville.quebec.qc.ca/apropos/gouvernance/conseil-municipal/membres.aspx)
 
 ## Download our backgrounder
-  <p>Download our <a href="{{ 'assets/docs/take-action/Alto Multimodal Pathway Backgrounder 3.pdf' | relative_url }}" download="Alto Multimodal Pathway Backgrounder 3.pdf">1-page backrounder</a> and share with your friends, family and decision makers.</p>
+  <p>Download our <a href="{{ 'assets/docs/take-action/Alto Multimodal Pathway Backgrounder 3.pdf' | relative_url }}" download="Alto Multimodal Pathway Backgrounder 3.pdf">1-page backgrounder</a> and share with your friends, family and decision makers.</p>
 
 <div class="share-block">
   <h2>Share this page</h2>

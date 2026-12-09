@@ -1,18 +1,18 @@
 ---
 title: The Case
-description: Overview of the case for designing the Alto corridor as a multimodal transportation corridor with a parallel public pathway.
-summary: Let's create a multimodal pathway alongside the Alto corridor.
+description: Overview of the case for designing the Alto corridor as a multimodal transportation corridor with a parallel multi-use pathway.
+summary: Let's create a multi-use pathway alongside the Alto corridor.
 permalink: /the-case/
 section_title: The Case
 section_url: /the-case/
 ---
 
   <figure>
-    <img src="{{ '/assets/images/Multimodal_pathway_the_case_wide_aspect_ratio.png' | relative_url }}" alt="The Case caption. Image showing High Speed Rail as a National Transportation Asset and the Multimodal pathway with cyclists, joggers and walkers (showing local value)">
+    <img src="{{ '/assets/images/Multimodal_pathway_the_case_wide_aspect_ratio.png' | relative_url }}" alt="The Case caption. Image showing High Speed Rail as a National Transportation Asset and the multi-use pathway with cyclists, joggers and walkers (showing local value)">
   </figure>
 
 ### Proposal
-We propose that the Alto High-Speed Rail corridor be designed from the outset as a multimodal transportation corridor, not just a rail line, by incorporating a parallel, continuous pathway for cycling, walking, and local mobility alongside the tracks.
+We propose that the Alto High-Speed Rail corridor be designed from the outset as a multimodal transportation corridor, not just a rail line, by incorporating a parallel, continuous multi-use pathway for cycling, walking, and local mobility alongside the tracks.
 
 The concept leverages the inherent advantages of rail corridors—direct routes, gentle grades, and long-distance connectivity—to create a “spine” that links communities, with local “offshoot” connections feeding into towns, trails, and urban networks. 
 

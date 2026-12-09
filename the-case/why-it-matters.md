@@ -1,12 +1,12 @@
 ---
-title: Why It Matters
-description: Why adding a multimodal pathway matters for connectivity, local benefit, tourism, active transportation, and long-term public value.
+title: Why the Multi-Use Pathway Matters
+description: Why adding a multi-use pathway matters for connectivity, local benefit, tourism, active transportation, and long-term public value.
 permalink: /the-case/why-it-matters/
 section_title: The Case
 section_url: /the-case/
 ---
 <figure>
-  <img src="{{ '/assets/images/Multimodal_pathway_why_it_matters.png' | relative_url }}" alt="Image showing the high speed rail line with train and adjacent multimodal corridor with cyclists, pedestrians, joggers, and people pushing strollers. There is a small village with stores and a cafe near to the trail. Image text: Local Use & Quality of Life: the trail offers a place to walk, bike and enjoy the landscape, fostering active, healthy communities. Tourism & Economy: A trail can link communities, support regional tourism, and bring more visitors to local shops and services. Active Transportation: A trail provides safe, direct routes for cycling and walking, encouraging sustainable travel. Connectivity & Barrier Prevention: A trail can prserve access or create new links for communities where the rail line might otherwise divide them. Integrating public pathways during design is more practical and cost effective than retrofitting later.">
+  <img src="{{ '/assets/images/Multimodal_pathway_why_it_matters.png' | relative_url }}" alt="Image showing the high speed rail line with train and adjacent multi-use pathway with cyclists, pedestrians, joggers, and people pushing strollers. There is a small village with stores and a cafe near to the trail. Image text: Local Use & Quality of Life: the trail offers a place to walk, bike and enjoy the landscape, fostering active, healthy communities. Tourism & Economy: A trail can link communities, support regional tourism, and bring more visitors to local shops and services. Active Transportation: A trail provides safe, direct routes for cycling and walking, encouraging sustainable travel. Connectivity & Barrier Prevention: A trail can prserve access or create new links for communities where the rail line might otherwise divide them. Integrating public pathways during design is more practical and cost effective than retrofitting later.">
 </figure>
 
 Major infrastructure corridors like Alto do more than move people between cities. They shape 
@@ -16,7 +16,7 @@ Major infrastructure corridors like Alto do more than move people between cities
 
 As such, the conversation around Alto is not only about travel times or economic competitiveness—it is also about what kind of corridor is being created, and who benefits from it.
 
-A multimodal pathway is worth considering because it offers a way to extend the corridor’s public value beyond rail users alone. 
+A multi-use pathway is worth considering because it offers a way to extend the corridor’s public value beyond rail users alone.
 
 High-speed rail primarily serves intercity travellers, but the corridor itself passes through and alongside many communities. A parallel pathway could allow those communities to interact with and benefit from the corridor directly, rather than experiencing it only as infrastructure that passes through.
 
@@ -37,9 +37,9 @@ Importantly, this is not about changing Alto’s core purpose. The primary funct
 
 Rather, it is about asking whether the corridor can also deliver additional public benefit at the same time, in a way that is proportionate, feasible, and responsive to local context.
 
-In that sense, the multimodal pathway concept is part of a broader public-interest conversation: how a major national investment can be designed not only to move people efficiently between cities, but also to create lasting, tangible value for the communities it touches.
+In that sense, the multi-use pathway concept is part of a broader public-interest conversation: how a major national investment can be designed not only to move people efficiently between cities, but also to create lasting, tangible value for the communities it touches.
 
-Importantly, a multi-modal pathway is complemented by bicycle-friendly trains and stations. People don't just travel between stations. They travel between origins and destinations. Bicycles help solve the "last-mile" problem and significantly increase the catchment area of rail stations. Cycling can also have a speed advantage over walking and driving, and reduces the need for large parking lots at stations and origin/destination parking.
+Importantly, a multi-use pathway is complemented by bicycle-friendly trains and stations. People don't just travel between stations. They travel between origins and destinations. Bicycles help solve the "last-mile" problem and significantly increase the catchment area of rail stations. Cycling can also have a speed advantage over walking and driving, and reduces the need for large parking lots at stations and origin/destination parking.
 
 Tourism is also supported by cycle-friendly trains and stations. Cycling day trips and long-distance "cycle one-way and return by train" trips become possible. This opens up new recreational opportunities and brings in tourism revenue for communities.
 

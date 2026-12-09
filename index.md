@@ -1,9 +1,9 @@
 ---
 layout: page
 hide_title: true
-title: Home
-description: "Corridor for All / Un corridor pour tous — High-Speed Rail. Human-Speed Trail. A year-round multimodal pathway alongside the proposed Alto high-speed rail corridor."
-summary: A public-benefit vision for considering a multimodal pathway alongside the proposed Alto high-speed rail project.
+title: Alto Multi-Use Pathway
+description: "Corridor for All / Un corridor pour tous — High-Speed Rail. Human-Speed Trail. A year-round multi-use pathway alongside the proposed Alto high-speed rail corridor."
+summary: A public-benefit vision for considering a multi-use pathway alongside the proposed Alto high-speed rail project.
 permalink: /
 ---
 
@@ -18,13 +18,13 @@ permalink: /
       <p lang="fr">{{ site.brand.tagline_fr | escape }}</p>
     </div>
   </div>
-  <h2 class="hero-proposal">A Multimodal Pathway Along the Alto Corridor</h2>
+  <h2 class="hero-proposal">A Multi-Use Pathway Along the Alto Corridor</h2>
   <figure>
-    <img src="{{ '/assets/images/Multimodal_Pathway_wide_aspect.png' | relative_url }}" alt="A conceptual view of the multimodal corridor">
+    <img src="{{ '/assets/images/Multimodal_Pathway_wide_aspect.png' | relative_url }}" alt="Conceptual illustration of a high-speed rail line alongside a multi-use pathway">
   </figure>
 
-  <p>Imagine a continuous multimodal spine stretching across the broader Toronto-Ottawa-Montréal-Québec City corridor, with meaningful links into local communities along the way.</p>
-  <p>Adding a year-round multimodal pathway (walk, run, bike, ski, etc) to the Alto HSR project transforms what was initially only a single-use rail line into a transportation corridor that contributes to national development, serves communities and becomes a tourist destination in and of itself for active transportation enthusiasts.
+  <p>Imagine a continuous multi-use pathway stretching across the broader Toronto-Ottawa-Montréal-Québec City corridor, with meaningful links into local communities along the way.</p>
+  <p>Adding a year-round multi-use pathway (MUP) for walking, running, cycling and skiing to the Alto HSR project would transform a single-purpose rail line into a multimodal transportation corridor that contributes to national development, serves communities and becomes a tourist destination in and of itself for active transportation enthusiasts.
   </p>
   <div class="hero-actions">
     <a class="button button-primary" href="{{ '/the-case/' | relative_url }}">Learn the Case</a>
@@ -35,7 +35,7 @@ permalink: /
 <section class="grid grid-3">
   <div class="section-card">
     <h2>What is the idea?</h2>
-    <p>Add a multimodal pathway parallel to the Alto High-Speed Rail.</p>
+    <p>Add a multi-use pathway parallel to the Alto High-Speed Rail.</p>
     <p><a href="{{ '/the-case/what-is-proposed/' | relative_url }}">What is proposed?</a></p>
   </div>
   <div class="section-card">
@@ -45,7 +45,7 @@ permalink: /
   </div>
   <div class="section-card">
     <h2>Get Involved</h2>
-    <p>What can you do to advocate for a multimodal pathway?</p>
+    <p>What can you do to advocate for a multi-use pathway?</p>
     <p><a href="{{ '/get-involved/' | relative_url }}">Get Involved</a></p>
   </div>
 </section>
