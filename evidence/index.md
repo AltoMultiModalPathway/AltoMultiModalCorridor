@@ -25,7 +25,7 @@ section_url: /evidence/
   <figcaption>The F3 Bicycle Highway. Photo credit: NEY Partners</figcaption>
 </figure>
 
-The [F3 Bicycle Highway](https://www.werkenaandering.be/en/working-on/cycling-infrastructure/f3-bicycle-highway)
+The [F3 Bicycle Highway](https://www.interregeurope.eu/good-practices/bicycle-highway-f3-leuven-brussels)
  ([see also](https://ney.partners/project/infrastructure-cycle-highway-f3/))
 - Belgium's F3 Cycling Highway follows an existing high-speed rail line, sharing many bridges and crossings to improve the directness and efficiency of the route.
 
@@ -45,7 +45,7 @@ The new O-Train bridges have included a parallel multi-use pathway in their desi
 ## RS1 Cycle Highway — Ruhr Valley, Germany
 <figure>
   <img src="{{ '/assets/images/evidence/rs1-ruhr.png' | relative_url }}" alt="Paved cycling route beside active railway tracks and under a road bridge" width="1024" height="709" loading="lazy" decoding="async">
-  <figcaption>RS1 beside the railway. Credit: Peter Obenhaus</figcaption>
+  <figcaption>RS1 beside the railway. Credit: <a href="https://urbanomnibus.net/2016/09/planning-the-radschnellweg/">Peter Obenhaus</a></figcaption>
 </figure>
 
 A section of the RS1 cycle highway in the densely populated Ruhr area, doubles as a service road for the railway between Mülheim and Essen (part of the TEN-T core network). In the centre of Mülheim the cycle highways utilises a disused railroad bridge to cross the Ruhr TEN-T inland waterway
@@ -55,40 +55,40 @@ Sources: [ECF — TEN-T and cycling: mapping good and bad practices across Europ
 ## LGV Est / Moselle — France
 <figure>
   <img src="{{ '/assets/images/evidence/lgv-est-moselle.jpg' | relative_url }}" alt="Cyclist on a paved route between railway infrastructure and the canal" width="1000" height="666" loading="lazy" decoding="async">
-  <figcaption>La Voie Bleue near the LGV Est crossing. Credit: ECF</figcaption>
+  <figcaption>La Voie Bleue near the LGV Est crossing. Credit: <a href="https://www.ecf.com/en/news/ten-t-and-cycling-mapping-good-and-bad-practices-across-europe/">ECF</a></figcaption>
 </figure>
 
 The LGV Est high speed railway crosses a TEN-T conventional line (North Sea - Mediterrean core corridor) and a TEN-T inland waterway (Moselle canal) half-way between Metz and Nancy. 
 
 The service road between the canal and the railway serves as a part of a long distance cycle route, La Voie Bleue.
 
-Sources: [La Voie Bleue — Metz to Pont-à-Mousson](https://en.lavoiebleue.com/cycle-route/metz-pont-a-mousson); [ConstruirAcier / OTUA — engineering structures of the LGV Est](https://www.otua.org/v3/pont-ouvrage-art/realisations/ouvrages-lgv-est.html).
+Sources: [La Voie Bleue — Metz to Pont-à-Mousson](https://en.lavoiebleue.com/cycle-route/metz-pont-a-mousson)
 
 ## Buitenvelderttunnel — Schiphol, Netherlands
 <figure>
   <img src="{{ '/assets/images/evidence/buitenveldertunnel.jpg' | relative_url }}" alt="Interior of a lit cycling tunnel beneath Schiphol Airport" width="1000" height="663" loading="lazy" decoding="async">
-  <figcaption>Buitenvelderttunnel. Credit: ECF.</figcaption>
+  <figcaption>Buitenvelderttunnel. Credit: <a href="https://www.ecf.com/en/news/ten-t-and-cycling-mapping-good-and-bad-practices-across-europe/">ECF</a></figcaption>
 </figure>
 
 The extension of the road tunnel under the Schiphol airport carried out between 1993 and 2000 included also adding a separate bicycle tunnel. The tunnel is 650 m long and connects the airport terminal with the town of Badhoevedorp, passing under one of the runways. It is also a part of the recreational cycle node network. 
 
 Alto could assess opportunities to integrate a separate public path with tunnel works, including emergency-access infrastructure being repurposed as a MUP.
 
-Sources: [Schiphol — Cycle around Schiphol](https://www.schiphol.nl/en/schiphol-as-a-neighbour/blog/cycle-around-schiphol/); [Dutch official traffic decision (2017)](https://zoek.officielebekendmakingen.nl/stcrt-2017-26362.html).
+Sources: [ECF](https://www.ecf.com/en/news/ten-t-and-cycling-mapping-good-and-bad-practices-across-europe/)
 
 ## Jauntal Bridge (Jauntalbrücke) — Austria
 <div class="grid grid-2">
 <figure>
   <img src="{{ '/assets/images/evidence/jauntal-bridge.png' | relative_url }}" alt="Railway bridge on tall piers crossing the Drau River" width="1213" height="908" loading="lazy" decoding="async">
-  <figcaption>Jauntal Bridge, Koralmbahn. Credit: ÖBB/emedia.</figcaption>
+  <figcaption>Jauntal Bridge, Koralmbahn. <a href="https://presse-oebb.at/news-oebb-jauntalbruecke-freigabe-von-fuss-und-radweg-als-letzter-grosser-meilenstein?id=201433">ÖBB emedia</a></figcaption>
 </figure>
 <figure>
   <img src="{{ '/assets/images/evidence/jauntal-path.png' | relative_url }}" alt="People with bicycles on the deck beneath the railway bridge" width="1200" height="800" loading="lazy" decoding="async">
-  <figcaption>Pedestrian and cycling deck below the tracks. Credit: ÖBB/emedia.</figcaption>
+  <figcaption>Pedestrian and cycling deck below the tracks. Credit: <a href="https://presse-oebb.at/news-oebb-jauntalbruecke-freigabe-von-fuss-und-radweg-als-letzter-grosser-meilenstein?id=201433">ÖBB emedia</a></figcaption>
 </figure>
 </div>
 
-The Jauntal Bridge crosses the Drau River in Carinthia as part of the Koralmbahn railway. The 428 metres bridge, 96 metres above the water, is designed for train speeds up to 250 km/h includes a dedicated walking and cycling deck beneath the rail structure.
+The Jauntal Bridge crosses the Drau River in Carinthia as part of the Koralmbahn railway. The 428 metre-long bridge, 96 metres above the water, is designed for train speeds up to 250 km/h and includes a dedicated MUP deck beneath the rail structure.
 
 Source: [ÖBB — Jauntal Bridge walking and cycling deck reopening, June 20, 2024 (German)](https://presse-oebb.at/news-oebb-jauntalbruecke-freigabe-von-fuss-und-radweg-oebb?id=201433&imageid=787234&l=deutsch&menueid=0).
 
@@ -96,35 +96,31 @@ Source: [ÖBB — Jauntal Bridge walking and cycling deck reopening, June 20, 20
 <div class="grid grid-2">
 <figure>
   <img src="{{ '/assets/images/evidence/monostor-bridge.png' | relative_url }}" alt="Cable-stayed road bridge over the Danube beside an older railway bridge" width="1920" height="640" loading="lazy" decoding="async">
-  <figcaption>Monoštor Bridge. Credit: Duna-Dráva Cement.</figcaption>
+  <figcaption>Monoštor Bridge. Credit: <a href="https://www.duna-drava.hu/en/komarom-danube-bridge">Duna-Dráva Cement — Monoštor Bridge</a></figcaption>
 </figure>
 <figure>
   <img src="{{ '/assets/images/evidence/monostor-path.png' | relative_url }}" alt="Separated paved path with blue railings along the cable-stayed bridge" width="2048" height="1536" loading="lazy" decoding="async">
-  <figcaption>Pathway on the Monoštor Bridge. Credit: Pont-Terv.</figcaption>
+  <figcaption>Pathway on the Monoštor Bridge. Credit: <a href="https://pontterv.hu/en/munkaink/monostori-bridge/">Pont-Terv</a></figcaption>
 </figure>
 </div>
 
-The approximately 600-metre road bridge across the Danube connects Komárom in Hungary with Komárno in Slovakia. Opened in September 2020, the bridge provides pedestrian and cycling facilities alongside its road function. 
+Monoštor bridge connecting Komárom (Hungary) and Komárno (Slovakia), opened in 2020. The 600-metre bridge links the ports of the two Danube cities and includes cycle tracks on both sides of the bridge.
 
-This is a road bridge precedent for integrating active transportation into a major river crossing at construction time, with connections into the existing regional trail network.
-
-Sources: [European Commission — opening of the cross-border bridge (2020)](https://ec.europa.eu/futurium/en/transport/opening-eu-funded-cross-border-bridge-connecting-hungary-and-slovakia.html); [Duna-Dráva Cement — Monoštor Bridge](https://www.duna-drava.hu/en/komarom-danube-bridge); [European Climate, Infrastructure and Environment Executive Agency — project inauguration](https://cinea.ec.europa.eu/news-events/news/inauguration-eu-funded-bridge-between-hungary-and-slovakia-2020-09-24_en?prefLang=fi).
+Sources: [Duna-Dráva Cement — Monoštor Bridge](https://www.duna-drava.hu/en/komarom-danube-bridge); [European Climate, Infrastructure and Environment Executive Agency — project inauguration](https://cinea.ec.europa.eu/news-events/news/inauguration-eu-funded-bridge-between-hungary-and-slovakia-2020-09-24_en?prefLang=fi); [Pont-Terv](https://pontterv.hu/en/munkaink/monostori-bridge/)
 
 ## Prater Bridge — Vienna, Austria
 <div class="grid grid-2">
 <figure>
   <img src="{{ '/assets/images/evidence/prater-path.png' | relative_url }}" alt="Paved pathway under the motorway deck alongside the Danube" width="400" height="225" loading="lazy" decoding="async">
-  <figcaption>Pathway beneath the Prater Bridge. Credit: Mapy.</figcaption>
+  <figcaption>Pathway beneath the Prater Bridge. Credit: <a href="http://mapy.com/">Mapy</a></figcaption>
 </figure>
 <figure>
   <img src="{{ '/assets/images/evidence/prater-bridge.png' | relative_url }}" alt="Underside of the motorway bridge with a pathway below the roadway" width="472" height="354" loading="lazy" decoding="async">
-  <figcaption>Prater Bridge viewed from the riverbank. Credit: ORF Wien (Vienna).</figcaption>
+  <figcaption>Prater Bridge viewed from the riverbank. Credit: <a href="https://wien.orf.at/">ORF Wien (Vienna)</a></figcaption>
 </figure>
 </div>
 
 During the 1997 redevelopment of Vienna's Prater motorway bridge over the Danube, steel pedestrian and cycling walkways were suspended below the main bridge structure, with ramps and other connections to the surrounding MUP network.
-
-Source: [City of Vienna — redevelopment and pedestrian/cycling connections, March 6, 1998 (German)](https://presse.wien.gv.at/presse/1998/03/06/goerg-prater-hochstrasse-bei-laufendem-verkehr-erneuert).
 
 ## European Cycling Foundation TEN-T Position Paper
 <figure>
