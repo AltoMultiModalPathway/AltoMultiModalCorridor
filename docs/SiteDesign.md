@@ -34,6 +34,12 @@ The initiative uses these exact names and taglines:
 - Align the visible proposal heading, relevant page titles, descriptions, summaries, and descriptive image alternative text with the terminology. The existing `{% seo %}` tag in `_layouts/default.html` generates search and social metadata (including Open Graph and Twitter card data) from `_config.yml` and page front matter. Preserve canonical URLs and the default preview image path; use descriptive image alt metadata. Do not add a meta-keywords tag or duplicate manually generated SEO tags. Use natural, relevant words rather than keyword stuffing.
 - Preserve direct quotations, source titles, published permalinks, GitHub repository identity, asset filenames, email address and historical change log entries. Existing binary images and PDFs are not rewritten in this phase; they may still contain legacy wording. Update living advocacy text, including the downloadable editable email template, but do not silently revise archived source documents. The example directory name in historical plans is not a migration instruction.
 
+## Browser favicon (2026-12-09)
+
+- Use the compact Corridor for All rail-and-pathway mark for browser tabs: `assets/images/favicon.svg` (editable vector source) and `favicon.ico` (16, 32, 48 and 64 px fallback). This is a browser icon, not a replacement for the approved bilingual wordmark or social preview image.
+- Declare both icons in `_layouts/default.html`, using Jekyll's `relative_url` filter so the generated URLs include the project base URL. Keep the ICO at the project root. No change to the SEO logo, social image or stylesheet versioning is needed.
+- Verify the generated icon URLs, their responses, and the browser tab on the local and published sites. An explicit icon avoids reliance on the browser's implicit host-root `/favicon.ico` request; a project site does not control the GitHub Pages host root. A cached older page or unrelated client may still request that path.
+
 ## Stylesheet cache versioning (2026-12-09)
 
 - The shared `_layouts/default.html` layout loads `assets/css/site.css` using `relative_url` followed by `?v={{ site.time | date: '%s' }}`. Jekyll's build time supplies a Unix timestamp. This keeps the same asset path (including the project base URL) while giving normal successive builds a new stylesheet URL. It does not require a custom plugin or a manual version increment.
@@ -278,6 +284,15 @@ Each major section should have a landing page with:
 - downloadable artifacts
 - dates and context
 - For infrastructure precedents, distinguish direct rail examples from transferable road/airport designs, give authoritative source links and a separately labelled relevance-to-Alto interpretation; qualify unverified claims. Include descriptive alternative text and photo credits, and do not assume that a precedent proves site-specific safety or feasibility.
+
+### Content preservation and source verification (mandatory)
+
+- Treat the maintainer's latest committed text, captions, credits, quotations, links and image alternative text as authoritative. Preserve them verbatim in layout-only or coding tasks. Do not make unsolicited editorial changes, even to improve wording or fix apparent errors; report such issues separately.
+- When adding evidence from a supplied document or presentation, retain the original captions and attribution. Do not invent, paraphrase or substitute captions, credits or source links without explicit approval. If a caption or credit is missing or uncertain, flag it for the maintainer rather than guess.
+- Verify every new or changed source link against its actual destination: it must load successfully and directly support the specific claim or photograph (not merely the same topic). For photo credits, prefer the page containing the actual photograph and credit; confirm that the photo corresponds. Record any blocked, missing, inaccessible or unverified source and do not present it as verified or silently replace it. Preserve existing approved links unless changes are authorized. Verification of publication rights is a separate task when requested.
+- Keep factual evidence separate from interpretation; clearly identify unsupported claims. Do not fill gaps by generating plausible wording or citations.
+- For HTML `<figure>` and `<figcaption>` blocks use HTML anchors (`<a href="URL">Link text</a>`) rather than Markdown links. Use normal Markdown links in Markdown prose. Audit the generated caption rendering and click the links when possible.
+- Use the existing `.grid.grid-2` pattern to group two related figures, retaining their order, captions and image aspect ratios. It displays side by side when the available content width accommodates two 260px columns and stacks when it does not. Reuse responsive components instead of adding redundant CSS; verify desktop and narrow mobile widths, including overflow and caption legibility.
 
 ### What belongs on action pages
 - clear asks

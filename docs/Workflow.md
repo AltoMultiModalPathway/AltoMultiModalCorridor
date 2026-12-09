@@ -57,6 +57,19 @@ Verify the printed base commit matches `git rev-parse HEAD` and the approved bas
 
 Freshly extract the supplied snapshot; verify its ZIP integrity, original commit and presence of previously approved changes. Stop on a baseline discrepancy rather than reapplying earlier work. Read README, this workflow and relevant design/content documents. Record the scope and acceptance criteria, preserve unrelated files, URLs, branding, source references and binary assets unless authorized, and append to `ChangeLog.md` without altering previous entries. Distinguish tests performed from tests pending. Report assumptions, blockers and out-of-scope issues.
 
+### Development checklist (assistant)
+
+Apply the following checks for every task, marking each item passed, pending, failed or not applicable with reasons:
+
+- [ ] Confirm the current exported baseline and previously approved changes; read the relevant project documentation and agree the scope.
+- [ ] Preserve user-authored wording, captions, credits, image alt text, source links, existing assets and URLs unless changes are explicitly authorized. Layout changes must not rewrite content. Report unsolicited editorial issues separately.
+- [ ] For new evidence, retain the original captions and credits from the supplied material. Verify new or changed source URLs for both successful retrieval and direct relevance to the specific claim or exact photograph. Flag unverified or inaccessible sources without inventing replacements. Do not rewrite existing approved sources without authorization.
+- [ ] Use HTML anchors inside HTML figure captions; audit affected markup and verify links render as links. Reuse existing responsive layout classes and preserve image aspect ratios.
+- [ ] Verify affected internal paths, shared navigation, branding, accessibility, metadata, favicon and CSS cache versioning as applicable. Check rendered desktop and narrow mobile layouts where possible. Distinguish source checks, actual build/browser checks and live HTTP checks; never claim a test passed if it was not performed.
+- [ ] Update relevant design/workflow documentation and append to `ChangeLog.md`; preserve earlier entries.
+- [ ] Review the exact diff, check whitespace, validate binary assets if changed, test patch application (including Windows checkout line endings) and return the package with any limitations and acceptance commands.
+- [ ] After maintainer import and acceptance, confirm the approved commit was merged and pushed, and verify the deployment and live site separately. No publication without maintainer approval.
+
 Return an import ZIP with exactly two files at its root:
 
 - `base-commit.txt`: the full original exported commit ID on one line (not a temporary repository commit ID).
@@ -101,6 +114,16 @@ http://127.0.0.1:4000/AltoMultiModalCorridor/
 ```
 
 Stop if an unexpected file or whitespace error is reported. Open the local preview URL above (or the URL printed by Jekyll). Review the requested changes, affected internal links, images, documents, navigation, desktop/mobile layout and browser titles. Click repaired links from their source pages and verify the destination; check new source links and photo credits on evidence pages. For a full link audit, check all public page permalinks, shared navigation and breadcrumbs, links, image/download paths, anchors and generated HTML (including the project base URL). Record any tests that cannot be run. Restart Jekyll after `_config.yml` changes. Stop the server with Ctrl+C when finished. Do not publish until the task passes acceptance.
+
+For favicon changes, stop Jekyll and build, then check the generated icon declarations and files:
+
+```powershell
+bundle exec jekyll build
+Select-String -Path .\_site\index.html -Pattern 'rel="icon"'
+Get-Item .\_site\favicon.ico, .\_site\assets\images\favicon.svg
+```
+
+Restart `bundle exec jekyll serve` and open both icon URLs under the project base URL. Reload a page (Ctrl+F5 if cached); verify the tab icon and Network responses. An implicit host-root `/favicon.ico` request is different from the explicit project icon URL. Check the server log for failures of the declared icon requests. For responsive figure changes, compare a desktop viewport (e.g. 1024px) and a narrow mobile viewport (e.g. 375px) using Firefox Responsive Design Mode (Ctrl+Shift+M); verify the pictures, original captions, aspect ratios and absence of horizontal overflow.
 
 For changes affecting SEO or CSS, stop Jekyll and run two builds:
 
